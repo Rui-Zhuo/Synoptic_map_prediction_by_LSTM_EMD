@@ -19,3 +19,13 @@ pdftoppm -f 12 -l 12 -scale-to 2400 -x 350 -y 205 -W 1110 -H 640 -singlefile -pn
 ```
 
 The external local RESULT archive contains historical plot exports. The curated README set uses the publication PDF to keep the displayed figures consistent with the cited paper.
+
+## Journal issue cover
+
+[science_china_earth_sciences_2024_67_8_cover.jpg](science_china_earth_sciences_2024_67_8_cover.jpg) is the published cover of **Science China Earth Sciences, Volume 67, Issue 8 (August 2024)**, displayed at the top of the repository README.
+
+- Publisher issue page: https://link.springer.com/journal/11430/volumes-and-issues/67-8
+- Publisher cover preview (used to verify the issue): https://media.springernature.com/w685/springer-static/cover/journal/11430/67/8.jpg
+- Stored image source: the original-resolution cover image attached to Figure 1 of the Peking University announcement below (1240 × 1654 pixels).
+- The [Peking University research announcement](https://sess.pku.edu.cn/info/1291/4509.htm) identifies this work as the issue's cover article and describes the cover in its Figure 1 caption.
+- Retrieved on 2026-12-01 and stored unchanged. The cover retains its original publisher/creator rights; no new license is asserted.

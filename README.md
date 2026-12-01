@@ -1,3 +1,11 @@
+<p align="center">
+  <a href="https://link.springer.com/journal/11430/volumes-and-issues/67-8">
+    <img src="figures/science_china_earth_sciences_2024_67_8_cover.jpg" alt="Science China Earth Sciences cover, Volume 67, Issue 8, August 2024" width="480">
+  </a>
+</p>
+
+<p align="center"><em>Science China Earth Sciences — Volume 67, Issue 8 (August 2024). Cover featuring this study.</em></p>
+
 # Solar Activity and Synoptic-Map Prediction with LSTM and EMD
 
 Research code for forecasting sunspot numbers and the large-scale photospheric magnetic field. The workflow separates spatial structure through spherical harmonics, models temporal evolution with Long Short-Term Memory (LSTM) networks and Empirical Mode Decomposition (EMD), and reconstructs low-order magnetic synoptic maps for Solar Cycle 25.
@@ -11,30 +19,6 @@ Associated article: **Rui Zhuo et al., “Prediction of solar activities: Sunspo
 3. **Predict sunspot numbers.** Train an LSTM on the 13-month smoothed monthly series, validate the model against historical intervals, and extend the sequence recursively over 144 months.
 4. **Predict harmonic coefficients.** Decompose each selected coefficient into EMD components, train a separate LSTM for each component, and sum their forecasts. The published map prediction retains degrees l ≤ 5, corresponding to 36 signed-order coefficient series including l=0.
 5. **Reconstruct and evaluate maps.** Assemble per-rotation harmonic tables, synthesize magnetic maps, and compare their polarity, residuals, and field correlations with observations. PFSS and externally computed SWMF products provide additional context for large-scale coronal and heliospheric applications.
-
-### Key figures
-
-These five figures are extracted from the supplied English publication PDF. They show the **published 2024 results**, including forecasts made at that time, rather than results regenerated during repository organization. Figure numbers follow the paper; see [figure provenance](figures/README.md).
-
-**Figure 10 — From a time series to a recursive forecast.** Sliding windows, the training/validation/test stages, and iterative LSTM prediction connect the modeling steps.
-
-![Published Figure 10: LSTM modeling and forecasting workflow](figures/figure_10_lstm_workflow.png)
-
-**Figure 11 — Sunspot-number prediction.** Historical validation for Solar Cycle 24 and the original Solar Cycle 25 forecast show the temporal modeling component of the study.
-
-![Published Figure 11: sunspot-number forecasts](figures/figure_11_sunspot_prediction.png)
-
-**Figure 12 — EMD–LSTM coefficient prediction.** Separate forecasts of the intrinsic mode functions and residual combine into the axial-dipole coefficient forecast.
-
-![Published Figure 12: EMD-LSTM prediction of the axial dipole](figures/figure_12_emd_lstm.png)
-
-**Figure 14 — Predicted global magnetic maps.** Degree-five reconstruction turns the predicted time series into spatial distributions for selected Carrington rotations.
-
-![Published Figure 14: predicted magnetic synoptic maps](figures/figure_14_predicted_maps.png)
-
-**Figure 15 — Comparison with observations.** Predicted maps, observed maps, residuals, and field-value distributions show the spatial validation at CR2259 and CR2261.
-
-![Published Figure 15: prediction and observation comparison](figures/figure_15_map_validation.png)
 
 ## Repository layout
 
@@ -54,7 +38,7 @@ Synoptic_map_prediction_by_LSTM_EMD/   # Local Git checkout: CODE/
 ├── config/                          # Shared defaults and local template
 ├── src/smp/                         # Python configuration and utilities
 ├── tests/                           # Portable helper tests
-├── figures/                         # Five paper figures and provenance
+├── figures/                         # Issue cover, five paper figures and provenance
 ├── paper/                           # Supplied English and Chinese PDFs
 ├── references/paper.bib             # Downloadable BibTeX citation
 ├── docs/                            # Data, publication and organization notes
@@ -106,7 +90,7 @@ run('plot_synoptic_map/neaten_predict_harmonic_coefficient.m')
 run('plot_synoptic_map/plot_synoptic_map_from_harmonic_coefficient.m')
 ```
 
-The scripts retain interactive research settings. Some downstream plots need precomputed grids, workspace variables, or exports whose save statements are disabled; this is not a one-command reproduction. The 2024 forecasts shown above are historical study results and have not been updated against later observations.
+The scripts retain interactive research settings. Some downstream plots need precomputed grids, workspace variables, or exports whose save statements are disabled; this is not a one-command reproduction. The 2024 forecasts in the key figures are historical study results and have not been updated against later observations.
 
 ### Verification
 
@@ -260,3 +244,27 @@ We thank the Royal Observatory of Belgium/SILSO and Wilcox Solar Observatory for
 The published work acknowledges the National Natural Science Foundation of China (42241118, 42174194, 42150105, 42204166, 42241106, 42074207), the National Key R&D Program of China (2021YFA0718600, 2022YFF0503800), and CNSA (D050106). Limei Yan also acknowledges the Youth Innovation Promotion Association of the Chinese Academy of Sciences (2021064).
 
 The implementation uses the scientific Python, PyTorch, TensorFlow/Keras, PyWavelets, EMD-signal, SunPy, and pfsspy ecosystems alongside MATLAB. No software license has been selected for this repository; the original data and third-party components retain their respective terms.
+
+## Key figures
+
+These five figures are extracted from the supplied English publication PDF. They show the **published 2024 results**, including forecasts made at that time, rather than results regenerated during repository organization. Figure numbers follow the paper; see [figure provenance](figures/README.md).
+
+**Figure 10 — From a time series to a recursive forecast.** Sliding windows, the training/validation/test stages, and iterative LSTM prediction connect the modeling steps.
+
+![Published Figure 10: LSTM modeling and forecasting workflow](figures/figure_10_lstm_workflow.png)
+
+**Figure 11 — Sunspot-number prediction.** Historical validation for Solar Cycle 24 and the original Solar Cycle 25 forecast show the temporal modeling component of the study.
+
+![Published Figure 11: sunspot-number forecasts](figures/figure_11_sunspot_prediction.png)
+
+**Figure 12 — EMD–LSTM coefficient prediction.** Separate forecasts of the intrinsic mode functions and residual combine into the axial-dipole coefficient forecast.
+
+![Published Figure 12: EMD-LSTM prediction of the axial dipole](figures/figure_12_emd_lstm.png)
+
+**Figure 14 — Predicted global magnetic maps.** Degree-five reconstruction turns the predicted time series into spatial distributions for selected Carrington rotations.
+
+![Published Figure 14: predicted magnetic synoptic maps](figures/figure_14_predicted_maps.png)
+
+**Figure 15 — Comparison with observations.** Predicted maps, observed maps, residuals, and field-value distributions show the spatial validation at CR2259 and CR2261.
+
+![Published Figure 15: prediction and observation comparison](figures/figure_15_map_validation.png)
